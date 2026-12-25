@@ -30,6 +30,8 @@ add_library(dpi_core STATIC
     src/process_resolver.cpp
 )
 
+set_target_properties(dpi_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
+
 target_include_directories(dpi_core PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
